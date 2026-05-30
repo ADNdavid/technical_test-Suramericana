@@ -1,0 +1,78 @@
+# Dependencies
+node_modules
+npm-debug.log
+yarn-error.log
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Build
+build/
+dist/
+.strapi-updater.json
+
+# Logs
+logs
+*.log
+
+# IDEs
+.vscode
+.idea
+*.swp
+*.swo
+*.swn
+.DS_Store
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Testing
+coverage/
+.nyc_output
+
+# Strapi
+.strapi
+.strapi/
+.cache/
+public/uploads/
+!public/uploads/.gitkeep
+
+# Temporary files
+tmp/
+temp/
+
+# Database
+.tmp/
+*.db
+*.sqlite
+*.sqlite3
+
+# Node
+.npm
+.node-gyp
+
+# Optional npm cache directory
+.npm
+
+# Optional REPL history
+.node_repl_history
+
+# Yarn
+.yarn-integrity
+.yarn/cache
+.yarn/unplugged
+.yarn/build-state.yml
+.yarn/install-state.gz
+.pnp.*
+
+# Docker
+.dockerignore
+docker-compose.override.yml
+
+# Misc
+*.pem
+*.key
+secrets/
