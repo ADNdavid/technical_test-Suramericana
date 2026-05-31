@@ -1,27 +1,42 @@
-import { useQuery } from '@tanstack/react-query';
-import { fetchPortfolio } from '../../shared/api/portfolioApi';
-import { LoadingSkeleton } from '../../shared/ui/LoadingSkeleton';
-import { SectionTitle } from '../../shared/ui/SectionTitle';
-import styles from './PortfolioSection.module.css';
+import { ArrowRight } from "lucide-react";
+import styles from "./PortfolioSection.module.css";
+import heroPortrait from "@/assets/hero-portrait.jpg";
 
-export function PortfolioSection() {
-  const { data, isLoading, isError, error } = useQuery({ queryKey: ['portfolio'], queryFn: fetchPortfolio });
-  const portfolio = data?.data?.attributes || data?.attributes || {};
-
-  if (isLoading) {
-    return <LoadingSkeleton label="Loading portfolio..." className={styles.sectionCard} />;
-  }
-
-  if (isError) {
-    return <div className={styles.error}>{error?.friendlyMessage || 'Unable to load portfolio.'}</div>;
-  }
-
+export default function PortfolioSection() {
   return (
-    <section id="home" className={styles.sectionCard}>
-      <SectionTitle label="HOME" description="Welcome to the pixel portfolio" />
-      <h1>{portfolio.name || 'Developer Name'}</h1>
-      <p>{portfolio.profession || 'Full-stack developer with a love for game-inspired interfaces.'}</p>
-      <div className={styles.summary}>{portfolio.shortDescription || 'Building responsive, containerized web experiences with Strapi and React.'}</div>
+    <section className={styles.section}>
+      <div>
+        <span className={styles.badge}>
+          <span className={styles.dot} />
+          Disponible para proyectos
+        </span>
+        <h1 className={styles.title}>
+          Construyo productos digitales{" "}
+          <span className={styles.gradient}>elegantes y rápidos</span>.
+        </h1>
+        <p className={styles.subtitle}>
+          Diseñador y desarrollador full-stack. Combino estética minimalista
+          con código limpio para crear experiencias memorables.
+        </p>
+        <div className={styles.ctas}>
+          <a className={styles.btnPrimary} href="#projects">
+            Ver proyectos <ArrowRight size={16} />
+          </a>
+          <a className={styles.btnOutline} href="#">
+            Descargar CV
+          </a>
+        </div>
+      </div>
+      <div className={styles.visual}>
+        <div className={styles.glow} />
+        <img
+          className={styles.image}
+          src={heroPortrait}
+          alt="Retrato del autor"
+          width={1024}
+          height={1024}
+        />
+      </div>
     </section>
   );
 }

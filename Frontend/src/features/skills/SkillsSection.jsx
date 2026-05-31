@@ -1,36 +1,24 @@
-import { useQuery } from '@tanstack/react-query';
-import { fetchSkills } from '../../shared/api/skillsApi';
-import { LoadingSkeleton } from '../../shared/ui/LoadingSkeleton';
-import { SectionTitle } from '../../shared/ui/SectionTitle';
-import { PixelCard } from '../../shared/ui/PixelCard';
-import styles from './SkillsSection.module.css';
+import { Code2, Palette, Zap } from "lucide-react";
+import styles from "./SkillsSection.module.css";
 
-export function SkillsSection() {
-  const { data, isLoading, isError, error } = useQuery({ queryKey: ['skills'], queryFn: fetchSkills });
-  const skills = data?.data || [];
+const skills = [
+  { icon: Code2, label: "Desarrollo", value: "Frontend & Backend" },
+  { icon: Palette, label: "Diseño", value: "UI / UX Systems" },
+  { icon: Zap, label: "Performance", value: "Web Optimization" },
+];
 
-  if (isLoading) {
-    return <LoadingSkeleton label="Loading skills..." className={styles.sectionCard} />;
-  }
-
-  if (isError) {
-    return <div className={styles.error}>{error?.friendlyMessage || 'Unable to load skills.'}</div>;
-  }
-
+export default function SkillsSection() {
   return (
-    <section id="skills" className={styles.sectionCard}>
-      <SectionTitle label="SKILLS" description="Technical skills" />
-      <div className={styles.grid}>
-        {skills.map((skill) => {
-          const attrs = skill.attributes || {};
-          return (
-            <PixelCard key={skill.id} title={attrs.name || 'Skill'}>
-              <p>{attrs.description || 'No description available.'}</p>
-              <span className={styles.badge}>{attrs.level || 'Intermediate'}</span>
-            </PixelCard>
-          );
-        })}
-      </div>
+    <section className={styles.grid}>
+      {skills.map(({ icon: Icon, label, value }) => (
+        <div key={label} className={styles.card}>
+          <div className={styles.iconBox}><Icon size={18} /></div>
+          <div>
+            <p className={styles.label}>{label}</p>
+            <p className={styles.value}>{value}</p>
+          </div>
+        </div>
+      ))}
     </section>
   );
 }

@@ -1,0 +1,56 @@
+@font-face {
+  font-family: "Sora";
+  font-style: normal;
+  font-weight: 100 800;
+  font-display: swap;
+  src: url("https://fonts.gstatic.com/s/sora/v12/xMQOuFFYT72X5wkB_18qmnndmSdSnk-DKQJRBg.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Manrope";
+  font-style: normal;
+  font-weight: 200 800;
+  font-display: swap;
+  src: url("https://fonts.gstatic.com/s/manrope/v15/xn7_YHE41ni1AdIRggexSg.woff2") format("woff2");
+}
+
+:root {
+  --radius: 0.875rem;
+  --font-sans: "Manrope", ui-sans-serif, system-ui, sans-serif;
+  --font-heading: "Sora", ui-sans-serif, system-ui, sans-serif;
+
+  --color-background: oklch(0.99 0.003 247);
+  --color-foreground: oklch(0.21 0.04 264);
+  --color-card: oklch(1 0 0);
+  --color-primary: oklch(0.62 0.18 258);
+  --color-primary-foreground: oklch(0.99 0.003 247);
+  --color-secondary: oklch(0.95 0.012 247);
+  --color-secondary-foreground: oklch(0.21 0.04 264);
+  --color-muted-foreground: oklch(0.55 0.035 257);
+  --color-accent: oklch(0.92 0.04 240);
+  --color-border: oklch(0.92 0.012 247);
+  --color-sidebar: oklch(0.985 0.004 247);
+  --color-sidebar-border: oklch(0.92 0.012 247);
+
+  --gradient-hero: linear-gradient(135deg, oklch(0.99 0.003 247) 0%, oklch(0.93 0.04 245) 100%);
+  --gradient-primary: linear-gradient(135deg, oklch(0.62 0.18 258), oklch(0.72 0.14 230));
+  --shadow-elegant: 0 10px 40px -12px oklch(0.62 0.18 258 / 0.18);
+  --shadow-soft: 0 2px 12px -4px oklch(0.55 0.035 257 / 0.12);
+  --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+* { box-sizing: border-box; }
+html, body, #root { height: 100%; }
+body {
+  margin: 0;
+  background: var(--color-background);
+  color: var(--color-foreground);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+h1, h2, h3, h4, h5 {
+  font-family: var(--font-heading);
+  letter-spacing: -0.02em;
+  margin: 0;
+}
+p { margin: 0; }
+a { color: inherit; }

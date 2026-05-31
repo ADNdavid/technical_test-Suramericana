@@ -1,21 +1,32 @@
-.sectionCard {
+.section {
+  display: grid;
+  gap: 1.5rem;
   padding: 2rem;
-  margin-bottom: 2rem;
-  background: rgba(6, 16, 40, 0.9);
-  border: 2px solid #4f89ff;
-  border-radius: 18px;
+  border-radius: var(--radius);
+  background: var(--gradient-hero);
+  border: 1px solid var(--color-border);
 }
-
-.sectionCard p {
-  line-height: 1.8;
-  color: #d7e2ff;
-  font-size: 1rem;
-  max-width: 720px;
+.title {
+  font-family: var(--font-heading);
+  font-size: 1.75rem;
+  font-weight: 600;
+  letter-spacing: -0.02em;
 }
-
-.error {
-  color: #ff9d9d;
-  padding: 1rem;
-  border: 1px solid #ff7b7b;
-  border-radius: 12px;
+.text {
+  color: var(--color-muted-foreground);
+  max-width: 60ch;
+  line-height: 1.6;
+}
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+.tag {
+  font-size: 0.75rem;
+  padding: 0.25rem 0.625rem;
+  border-radius: 999px;
+  border: 1px solid var(--color-border);
+  background: var(--color-card);
+  color: var(--color-foreground);
 }

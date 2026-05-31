@@ -1,42 +1,18 @@
-# Frontend - Pixel Portfolio
+# Portfolio JSX (Vite + React)
 
-This React application is designed to run inside Docker while keeping the source code editable locally.
+Proyecto en JavaScript puro con CSS Modules.
 
-## Local development
-
-Copy the example environment file:
+## Uso
 
 ```bash
-cp .env.example .env
+npm install
+npm run dev
 ```
 
-Start the frontend container from the project root:
+## Estructura
 
-```bash
-docker-compose up --build frontend
-```
-
-Open the app at:
-
-```text
-http://localhost:5173
-```
-
-## Features
-
-- React 19 with Vite
-- React Router
-- Axios
-- TanStack Query
-- CSS Modules for component styles
-- Error boundary and friendly API error handling
-- Skeleton loaders for asynchronous requests
-- Pixel-art inspired UI elements
-- Dockerized development environment with file sync
-
-## Available scripts
-
-- `npm run dev`
-- `npm run build`
-- `npm run preview`
-- `npm test`
+- `src/app/layouts/MainLayout.jsx` — layout dashboard (sidebar + header + main)
+- `src/components/AppSidebar.jsx` — sidebar responsive con toggle móvil
+- `src/features/{portfolio,skills,projects,about,contact}` — secciones
+- `src/styles.css` — tokens globales (paleta Cloud White, tipografía Sora/Manrope)
+- Alias `@/` apunta a `src/`
