@@ -1,0 +1,21 @@
+.sectionCard {
+  padding: 2rem;
+  margin-bottom: 2rem;
+  background: rgba(6, 16, 40, 0.9);
+  border: 2px solid #4f89ff;
+  border-radius: 18px;
+}
+
+.sectionCard p {
+  line-height: 1.8;
+  color: #d7e2ff;
+  font-size: 1rem;
+  max-width: 720px;
+}
+
+.error {
+  color: #ff9d9d;
+  padding: 1rem;
+  border: 1px solid #ff7b7b;
+  border-radius: 12px;
+}

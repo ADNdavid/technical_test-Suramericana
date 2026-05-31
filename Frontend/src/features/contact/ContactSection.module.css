@@ -1,0 +1,37 @@
+.sectionCard {
+  padding: 2rem;
+  margin-bottom: 2rem;
+  background: rgba(6, 16, 40, 0.9);
+  border: 2px solid #4f89ff;
+  border-radius: 18px;
+}
+
+.contactGrid {
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+}
+
+.contactCard {
+  padding: 1rem;
+  background: rgba(17, 31, 68, 0.95);
+  border: 1px dashed rgba(79, 137, 255, 0.22);
+  border-radius: 16px;
+}
+
+.contactCard h3 {
+  margin: 0 0 0.5rem;
+}
+
+.contactCard p {
+  margin: 0;
+  color: #c5d3ff;
+  word-break: break-word;
+}
+
+.error {
+  color: #ff9d9d;
+  padding: 1rem;
+  border: 1px solid #ff7b7b;
+  border-radius: 12px;
+}

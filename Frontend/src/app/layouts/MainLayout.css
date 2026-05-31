@@ -1,0 +1,56 @@
+.app-shell {
+  min-height: 100vh;
+  background: radial-gradient(circle at top, #15202b 0%, #070b12 55%);
+  color: #edf2ff;
+}
+
+.app-header {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 1.25rem;
+  background: rgba(3, 12, 31, 0.95);
+  border-bottom: 4px solid #4f89ff;
+}
+
+.brand {
+  font-family: 'Press Start 2P', sans-serif;
+  font-size: 1rem;
+  letter-spacing: 0.2em;
+}
+
+.site-nav {
+  display: flex;
+  gap: 0.75rem;
+}
+
+.site-nav a {
+  color: #b8d1ff;
+  text-decoration: none;
+  font-size: 0.85rem;
+  border: 2px solid transparent;
+  padding: 0.55rem 0.85rem;
+  border-radius: 8px;
+}
+
+.site-nav a:hover,
+.site-nav a:focus-visible {
+  background: rgba(79, 137, 255, 0.15);
+  border-color: #4f89ff;
+}
+
+.app-main {
+  padding: 1.5rem 1.5rem 3rem;
+  max-width: 1280px;
+  margin: 0 auto;
+}
+
+.app-footer {
+  text-align: center;
+  padding: 1rem 0;
+  color: #7a8db7;
+  font-size: 0.85rem;
+}

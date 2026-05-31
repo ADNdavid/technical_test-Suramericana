@@ -1,0 +1,17 @@
+.section-title-block {
+  display: grid;
+  gap: 0.35rem;
+  margin-bottom: 1rem;
+}
+
+.section-label {
+  font-size: 0.75rem;
+  letter-spacing: 0.16em;
+  color: #7fa7ff;
+}
+
+.section-title-block h2 {
+  margin: 0;
+  font-size: clamp(1.75rem, 2.5vw, 2.5rem);
+  color: #f8fbff;
+}

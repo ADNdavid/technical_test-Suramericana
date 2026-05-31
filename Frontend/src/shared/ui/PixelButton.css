@@ -1,0 +1,16 @@
+.pixel-button {
+  border: 2px solid #79a7ff;
+  background: linear-gradient(180deg, #1b3c79 0%, #0b1f43 100%);
+  color: #f4faff;
+  padding: 0.85rem 1.25rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  cursor: pointer;
+  transition: transform 0.1s ease, background 0.15s ease;
+}
+
+.pixel-button:hover,
+.pixel-button:focus-visible {
+  background: linear-gradient(180deg, #2c5ed1 0%, #112b65 100%);
+  transform: translateY(-1px);
+}
