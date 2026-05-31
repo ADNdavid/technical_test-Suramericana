@@ -76,3 +76,5 @@ docker-compose.override.yml
 *.pem
 *.key
 secrets/
+
+Backend/src/data
