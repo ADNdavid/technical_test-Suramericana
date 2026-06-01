@@ -6,6 +6,7 @@ import SkillsSection from "@/features/skills/SkillsSection";
 import ProjectsSection from "@/features/projects/ProjectsSection";
 import AboutSection from "@/features/about/AboutSection";
 import ContactSection from "@/features/contact/ContactSection";
+import ProductsSection from "@/features/products/ProductsSection";
 
 import styles from "./MainLayout.module.css";
 
@@ -36,6 +37,7 @@ export default function MainLayout() {
             <PortfolioSection />
             <SkillsSection />
             <ProjectsSection />
+            <ProductsSection></ProductsSection>
             <div className={styles.about}>
               <AboutSection />
               <ContactSection />

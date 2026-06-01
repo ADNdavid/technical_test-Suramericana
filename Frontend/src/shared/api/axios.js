@@ -18,7 +18,24 @@ axiosInstance.interceptors.response.use(
   (response) => response,
   (error) => {
     const message = getHttpErrorMessage(error);
-    return Promise.reject({ ...error, friendlyMessage: message });
+    
+    error.friendlyMessage = message; 
+    return Promise.reject(error);
+  },
+);
+
+export const axiosInstanceProducts = axios.create({
+  baseURL: "https://fakestoreapi.com",
+  timeout: 10000,
+});
+
+axiosInstanceProducts.interceptors.response.use(
+  (response) => response,
+  (error) => {
+    const message = getHttpErrorMessage(error);
+    
+    error.friendlyMessage = message; 
+    return Promise.reject(error);
   },
 );
 

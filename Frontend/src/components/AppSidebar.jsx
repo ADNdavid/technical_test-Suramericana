@@ -1,11 +1,12 @@
 import { useState } from "react";
-import { Home, User, Briefcase, Mail, Sparkles, Menu } from "lucide-react";
+import { Home, User, Briefcase, Mail, Sparkles, Menu, ShoppingCart } from "lucide-react";
 import styles from "./AppSidebar.module.css";
 
 const items = [
   { title: "Home", url: "#", icon: Home },
   { title: "About me", url: "#about", icon: User },
   { title: "Projects", url: "#projects", icon: Briefcase },
+  { title: "Products", url: "#products", icon: ShoppingCart },
   { title: "Contact", url: "#contact", icon: Mail },
 ];
 
@@ -16,7 +17,7 @@ export default function AppSidebar() {
       <button
         className={styles.mobileToggle}
         onClick={() => setOpen((v) => !v)}
-        aria-label="Abrir menú"
+        aria-label="Open menu"
       >
         <Menu size={18} />
       </button>
