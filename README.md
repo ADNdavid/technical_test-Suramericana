@@ -36,6 +36,8 @@
 
 - [.github/](.github/) - AI prompts history and compiled assistant logs.
 - [Backend/docs/SEED_DATA.md](./Backend/docs/SEED_DATA.md) - Sample data setup template
+- [.github/architecture-reasoning.md](.github/architecture-reasoning.md) - Solution to Exercise 3.
+- [.github/ai-assisted-code-refactoring.md](.github/ai-assisted-code-refactoring.md) - Solution to Exercise 4.
 
 ## 🚀 Quick Start
 
