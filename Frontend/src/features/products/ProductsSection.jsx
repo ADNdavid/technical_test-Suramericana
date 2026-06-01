@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState } from "react";
 import { ChevronLeft, ChevronRight, Star } from "lucide-react";
 import { axiosInstanceProducts } from "../../shared/api/axios";
+import axios from "axios";
 import styles from "./ProductsSection.module.css";
 
 export default function ProductsSection() {
