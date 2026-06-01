@@ -36,12 +36,6 @@
       "type": "richtext",
       "required": true
     },
-    "image": {
-      "type": "media",
-      "multiple": false,
-      "required": false,
-      "allowedTypes": ["images"]
-    },
     "technologies": {
       "pluginOptions": {
         "i18n": {
