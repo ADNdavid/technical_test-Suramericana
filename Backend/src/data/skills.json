@@ -1,0 +1,77 @@
+[
+    {
+        "name": "Python",
+        "level": "Advanced",
+        "description": "Code2"
+    },
+    {
+        "name": "Java",
+        "level": "Beginner",
+        "description": "Code2"
+    },
+    {
+        "name": "MySQL",
+        "level": "Beginner",
+        "description": "Database"
+    },
+    {
+        "name": "Docker",
+        "level": "Beginner",
+        "description": "Container"
+    },
+    {
+        "name": "Bash",
+        "level": "Beginner",
+        "description": "Terminal"
+    },
+    {
+        "name": "Git",
+        "level": "Intermediate",
+        "description": "GitFork"
+    },
+    {
+        "name": "Power BI",
+        "level": "Intermediate",
+        "description": "Package"
+    },
+    {
+        "name": "Power Apps",
+        "level": "Intermediate",
+        "description": "Package"
+    },
+    {
+        "name": "Aws - EC2 - S3",
+        "level": "Beginner",
+        "description": "Cloud"
+    },
+    {
+        "name": "Azure DevOps",
+        "level": "Intermediate",
+        "description": "Cloud"
+    },
+    {
+        "name": "FastAPI",
+        "level": "Intermediate",
+        "description": "Zap"
+    },
+    {
+        "name": "Spring Boot",
+        "level": "Beginner",
+        "description": "Zap"
+    },
+    {
+        "name": "Angular",
+        "level": "Beginner",
+        "description": "Zap"
+    },
+    {
+        "name": "React",
+        "level": "Intermediate",
+        "description": "Zap"
+    },
+    {
+        "name": "JavaScript",
+        "level": "Intermediate",
+        "description": "Code2"
+    }
+]

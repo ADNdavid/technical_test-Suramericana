@@ -1,0 +1,32 @@
+[
+    {
+        "title": "Memory Game",
+        "description": "The game has three difficulty levels, where the player must find the matching pairs of characters before time runs out to advance. Once the game is completed, the result will be displayed on the leaderboard.",
+        "github": "https://github.com/ADNdavid/JuegoMemoria",
+        "locale": "en",
+        "technologies": ["JavaScript", "HTML", "CSS"],
+        "featured": true
+    },
+    {
+        "title": "Feel your emotions",
+        "description": "It consists of a web platform designed to monitor the emotional and mental state of young people in vulnerable contexts, using data analysis with Python to identify risk patterns and offer early support.",
+        "github": "https://github.com/ADNdavid/backend_feel-your-emotions",
+        "locale": "en",
+        "technologies": ["FastAPI", "Python"]
+    },
+    {
+        "title": "ADNbank",
+        "description": "That application will allow the administration of the clients, which includes customer registration, updating their data, and deleting them. Also, it will allow you to create financial products for your clients.",
+        "github": "https://github.com/ADNdavid/bootcampFullstackSP-Challenge",
+        "locale": "en",
+        "technologies": ["Java", "Spring Boot","Angular","JavaScript", "HTML", "CSS"],
+        "featured": true
+    },
+    {
+        "title": "Structure Solver",
+        "description": "2D structure calculation system using the stiffness matrix method.",
+        "github": "https://github.com/ADNdavid/StructureSolver",
+        "locale": "en",
+        "technologies": ["Python", "FastAPI", "Sympy"]
+    }
+]
