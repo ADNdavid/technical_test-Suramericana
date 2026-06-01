@@ -46,6 +46,8 @@ services:
       ADMIN_LAST_NAME: ${ADMIN_LAST_NAME}
       ADMIN_EMAIL: ${ADMIN_EMAIL}
       ADMIN_PASSWORD: ${ADMIN_PASSWORD}
+      SERVICE_EMAIL: ${SERVICE_EMAIL}
+      SERVICE_PASSWORD: ${SERVICE_PASSWORD}
       HOST: 0.0.0.0
       PORT: 1337
       STRAPI_TELEMETRY_DISABLED: true
@@ -67,7 +69,9 @@ services:
       dockerfile: Dockerfile
     container_name: portfolio-frontend
     environment:
-      - VITE_API_URL=http://localhost:1337/api
+      VITE_API_URL: http://localhost:1337/api
+      VITE_STRAPI_SERVICE_EMAIL: ${SERVICE_EMAIL}
+      VITE_STRAPI_SERVICE_PASSWORD: ${SERVICE_PASSWORD}
     ports:
       - "5173:5173"
     volumes:
