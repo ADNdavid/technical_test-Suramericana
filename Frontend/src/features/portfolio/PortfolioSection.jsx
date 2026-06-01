@@ -1,29 +1,51 @@
+import { useQuery } from "@tanstack/react-query";
+import { fetchPortfolio } from "../../shared/api/portfolioApi";
+import { LoadingSkeleton } from "../../shared/ui/LoadingSkeleton";
 import { ArrowRight } from "lucide-react";
 import styles from "./PortfolioSection.module.css";
 import heroPortrait from "@/assets/hero-portrait.jpg";
 
 export default function PortfolioSection() {
+  const { data, isLoading, isError, error } = useQuery({
+    queryKey: ["portfolio"],
+    queryFn: fetchPortfolio,
+  });
+  const portfolio = data?.data?.attributes || data?.attributes || {};
+  if (isLoading) {
+    return (
+      <LoadingSkeleton
+        label="Loading portfolio..."
+        className={styles.section}
+      />
+    );
+  }
+
+  if (isError) {
+    return (
+      <div className={styles.error}>
+        {error?.friendlyMessage || "Unable to load portfolio."}
+      </div>
+    );
+  }
   return (
     <section className={styles.section}>
       <div>
         <span className={styles.badge}>
           <span className={styles.dot} />
-          Disponible para proyectos
+          Available to build solutions
         </span>
         <h1 className={styles.title}>
-          Construyo productos digitales{" "}
-          <span className={styles.gradient}>elegantes y rápidos</span>.
+          {portfolio.name}{" "}
+          <span className={styles.gradient}>{portfolio.profession}</span>
         </h1>
-        <p className={styles.subtitle}>
-          Diseñador y desarrollador full-stack. Combino estética minimalista
-          con código limpio para crear experiencias memorables.
-        </p>
+        <p className={styles.subtitle}>{portfolio.shortDescription}</p>
         <div className={styles.ctas}>
           <a className={styles.btnPrimary} href="#projects">
-            Ver proyectos <ArrowRight size={16} />
+            See projects
+            <ArrowRight size={16} />
           </a>
           <a className={styles.btnOutline} href="#">
-            Descargar CV
+            Download CV
           </a>
         </div>
       </div>

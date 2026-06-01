@@ -3,7 +3,11 @@
   grid-template-columns: 1fr;
   gap: 1rem;
 }
-@media (min-width: 640px) { .grid { grid-template-columns: repeat(3, 1fr); } }
+@media (min-width: 640px) {
+  .grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
 
 .card {
   display: flex;
@@ -34,5 +38,16 @@
   background: var(--gradient-primary);
   color: var(--color-primary-foreground);
 }
-.label { font-size: 0.75rem; color: var(--color-muted-foreground); }
-.value { font-weight: 500; }
+.label {
+  font-size: 0.75rem;
+  color: var(--color-muted-foreground);
+}
+.value {
+  font-weight: 500;
+}
+.error {
+  color: #ff9d9d;
+  padding: 1rem;
+  border: 1px solid #ff7b7b;
+  border-radius: 12px;
+}

@@ -16,17 +16,17 @@ export default function MainLayout() {
       <div className={styles.main}>
         <header className={styles.header}>
           <div className={styles.headerLeft}>
-            <span className={styles.crumb}>/ Inicio</span>
+            <span className={styles.crumb}>/ Index</span>
           </div>
           <div className={styles.headerRight}>
-            <a className={styles.iconBtn} href="#" aria-label="GitHub">
+            <a className={styles.iconBtn} href="https://github.com/ADNdavid" aria-label="GitHub">
               <Github size={16} />
             </a>
-            <a className={styles.iconBtn} href="#" aria-label="LinkedIn">
+            <a className={styles.iconBtn} href="https://linkedin.com/in/adndavid/" aria-label="LinkedIn">
               <Linkedin size={16} />
             </a>
             <a className={styles.cta} href="#contact">
-              Contactar <ArrowRight size={14} />
+              Contact <ArrowRight size={14} />
             </a>
           </div>
         </header>

@@ -30,3 +30,9 @@
   background: var(--color-card);
   color: var(--color-foreground);
 }
+.error {
+  color: #ff9d9d;
+  padding: 1rem;
+  border: 1px solid #ff7b7b;
+  border-radius: 12px;
+}

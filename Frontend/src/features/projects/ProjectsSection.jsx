@@ -1,62 +1,73 @@
+import { useQuery } from "@tanstack/react-query";
+import { fetchProjects } from "../../shared/api/projectsApi";
+import { LoadingSkeleton } from "../../shared/ui/LoadingSkeleton";
 import { ArrowRight, ExternalLink } from "lucide-react";
 import styles from "./ProjectsSection.module.css";
 
-const projects = [
-  {
-    title: "Plataforma SaaS",
-    description: "Dashboard analítico con visualización en tiempo real.",
-    tags: ["React", "TypeScript", "D3"],
-    span: styles.spanBig,
-  },
-  {
-    title: "App Mobile",
-    description: "Aplicación de productividad multiplataforma.",
-    tags: ["React Native"],
-  },
-  {
-    title: "E-commerce",
-    description: "Tienda con pagos integrados.",
-    tags: ["Next.js", "Stripe"],
-  },
-  {
-    title: "Brand System",
-    description: "Sistema de diseño completo para startup.",
-    tags: ["Figma", "Design"],
-    span: styles.spanWide,
-  },
-];
-
 export default function ProjectsSection() {
+  const { data, isLoading, isError, error } = useQuery({
+    queryKey: ["projects"],
+    queryFn: fetchProjects,
+  });
+
+  const projects = data?.data || [];
+  console.log(projects);
+
+  if (isLoading) {
+    return (
+      <LoadingSkeleton label="Loading projects..." className={styles.section} />
+    );
+  }
+
+  if (isError) {
+    return (
+      <div className={styles.error}>
+        {error?.friendlyMessage || "Unable to load projects."}
+      </div>
+    );
+  }
+
   return (
     <section id="projects" className={styles.section}>
       <div className={styles.head}>
         <div>
-          <h2 className={styles.title}>Proyectos seleccionados</h2>
-          <p className={styles.sub}>Una muestra de trabajo reciente.</p>
+          <h2 className={styles.title}>Selected projects</h2>
+          <p className={styles.sub}>A sample of my recent work.</p>
         </div>
-        <a className={styles.link} href="#">
-          Ver todos <ArrowRight size={14} />
+        <a className={styles.link} href="https://github.com/ADNdavid?tab=repositories">
+          See all <ArrowRight size={14} />
         </a>
       </div>
       <div className={styles.grid}>
-        {projects.map((p) => (
-          <article key={p.title} className={`${styles.card} ${p.span ?? ""}`}>
-            <div className={styles.cardOverlay} />
-            <div className={styles.cardTop}>
-              <div className={styles.icon} />
-              <ExternalLink size={16} className={styles.ext} />
-            </div>
-            <div className={styles.body}>
-              <h3 className={styles.cardTitle}>{p.title}</h3>
-              <p className={styles.cardText}>{p.description}</p>
-              <div className={styles.tags}>
-                {p.tags.map((t) => (
-                  <span key={t} className={styles.tag}>{t}</span>
-                ))}
+        {projects.map((p) => {
+          const attrs = p.attributes || {};
+
+          return (
+            <article
+              key={p.id}
+              className={`${styles.card} ${attrs.featured ? styles.spanWide : ""}`}
+            >
+              <div className={styles.cardOverlay} />
+              <div className={styles.cardTop}>
+                <div className={styles.icon} />
+                <a href={attrs.github} target="_blank">
+                  <ExternalLink size={16} className={styles.ext} />
+                </a>
               </div>
-            </div>
-          </article>
-        ))}
+              <div className={styles.body}>
+                <h3 className={styles.cardTitle}>{attrs.title}</h3>
+                <p className={styles.cardText}>{attrs.description}</p>
+                <div className={styles.tags}>
+                  {(attrs.technologies || []).map((t) => (
+                    <span key={t} className={styles.tag}>
+                      {t}
+                    </span>
+                  ))}
+                </div>
+              </div>
+            </article>
+          );
+        })}
       </div>
     </section>
   );
